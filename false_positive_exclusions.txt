@@ -1,10 +1,8 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -19,7 +17,7 @@ Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,13 +26,11 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
