@@ -3,7 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -16,6 +16,7 @@ Hubski
 Instapaper
 Kongregate
 Linktree
+LushStories
 Memrise
 ObservableHQ
 Odysee
