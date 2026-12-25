@@ -4,7 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Audiojungle
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -46,5 +47,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
 xHamster
